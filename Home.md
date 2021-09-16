@@ -66,7 +66,6 @@ _Please note_: If edge-ml tells you that WebBLE is not available, follow the ins
 Also, make sure that your computer supports Bluetooth Low Energy.
 Otherwise, connecting to the Nicla Sense ME will not be possible. 
 
-
 ### Record dataset
 Now that you have connected to your device and configured the sensors according to your requirements, the next step is to record the first dataset.
 To do so, click the "Record" button next to your connected device. You will start see data coming in which will be automatically pushed to the edge-ml cloud. Once you click "Stop", edge-ml will redirect you to the dataset you have just recorded. If you want to record another dataset, just go back to your device and click "Record" again.
@@ -74,10 +73,11 @@ To do so, click the "Record" button next to your connected device. You will star
 In this example, we collect two datasets. The first dataset containes multiple repetitions of a 'Shake' gesture. The second dataset contains multiple repetitions of a 'Bump' gesture. We leave small breaks between the gesture repetitions to classify 'No Gesture' later.
 
 ### Add labels
-Now that you have collected your training data, you have to add labels to it so that they can be processed later.
+Now that you have collected your training data, you have to add labels to it so that they can be processed in the model training generation step later. Please navigate to "Labelings" in the top navigation bar in your project. Then click "+ Add Labeling Set" to add a new set of labels. You can now enter the name of the labeling set (e.g., in our case "Gesture Labels"). Then click on "+ Add Label" to add your desired labels. In our example scenario we are adding the labels based on the data we recorded earlier by adding 'Shake', 'Bump', and 'No Gesture'. The colors for the labels are generate automatically for you and you can easily change them by entering a different color HEX code.
 
 ### Train edge-ml model
 _Coming soon._
+
 ### Deploy and use
 _Coming soon._
 
