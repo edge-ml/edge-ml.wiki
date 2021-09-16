@@ -6,7 +6,7 @@ _edge-ml_ helps developers build models faster and more robustly with an open-so
 ## Overview
 This wiki page gives you a quick intro into edge-ml.
 - **[Before you start](Getting-started)**
-- **[Creating your first project](Creating-your-first-project)**
+- **[Creating your first edge-ml model](Creating-your-first-project)**
   - [Create project]()
   - [Connect device](Connect-device)
   - [Upload datasets](Upload-datasets)
@@ -17,22 +17,13 @@ This wiki page gives you a quick intro into edge-ml.
   - Project Structure
 - **[Advanced]()**
   - [Projects]()
+    - [Settings]()
     - [Adding team members]()
+    - [Enable Device API]()
   - [Datasets]()
-    - [CSV Upload]()
+    - [CSV Upload / Download]()
     - [Arduino, Android, node.js Libraries]()
-
-## Getting started
-Before you can start a new project, please navigate to [app.edge-ml.org](https://app.edge-ml.org) and create a new account.
-
-## Projects
-### Creating your first project
-
-## Devices
-
-## Datasets
-
-## Labeling
-
-## Machine Learning
+  - Account
+    - [Settings]()
+    - [2-Factor-Authentication]()
 
