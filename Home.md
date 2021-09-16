@@ -7,11 +7,11 @@ _edge-ml_ helps developers build models faster and more robustly with an open-so
 This wiki page gives you a quick intro into edge-ml.
 - **[Before you start](Getting-started)**
 - **[Creating your first project](Creating-your-first-project)**
-  - [Connecting to a device](Connecting-to-a-device)
-  - [Uploading your first dataset](Uploading-your-first-dataset)
+  - [Connect device](Connect-device)
+  - [Upload datasets](Upload-datasets)
   - [Add Labels](Adding-Labels)
-  - [Build your first model](Build-your-first-model)
-- How to contribute
+  - [Build and deploy edge-ml model](Build-your-first-model)
+- **How to contribute**
 - **Advanced**
   - Projects
     - Adding team members
