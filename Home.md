@@ -21,7 +21,7 @@ This wiki page gives you a quick intro into edge-ml.
 - **[Creating your first edge-ml model](#Creating-your-first-edge-ml-model)**
   - [Create project](#Create-project)
   - [Connect device](#Connect-device)
-  - [Upload datasets](#Upload-datasets)
+  - [Record datasets](#Record-datasets)
   - [Add Labels](#Add-Labels)
   - [Train edge-ml model](#Train-edge-ml-model)
   - [Deploy and use](#Deploy-and-use)
@@ -47,7 +47,32 @@ This wiki page gives you a quick intro into edge-ml.
 ## Creating your first edge-ml model
 ### Create project
 ### Connect device
-### Upload dataset
+Out of the box, edge-ml currently supports connecting to the following Arduinos:
+- [Nicla Sense ME]() (directly from your browser over BLE)
+- [ESP32]() (over WiFi using the dedicated edge-ml Arduino library)
+
+edge-ml also supports [Android]() and [node.js]().
+
+In this tutorial, we will focus on the Nicla Sense ME which already has sensors pre-installed and requires minimal setup.
+Please first install the BLE library from Bosch on your Nicla Sense ME board by following the steps listed [here]().
+
+Then, navigate to the project that you have created earlier on edge-ml. 
+Within in your project navigate to the tab "Devices" which will give you the possibility to connect to a new device using Bluetooth Low Energy by clicking the "Scan" button. Once your device is found, select it from the list of devices and click "Connect".
+The device then shows up in your list of connected devices with the possibility to enable different sensors and set their respective sampling rates. 
+You can now activate the sensors that you would like to record by selecting them from the list shown on your screen.
+In this example, we will activate the accelerometer and gyroscope sampling at 50 Hz.
+
+_Please note_: If edge-ml tells you that WebBLE is not available, follow the instructions to activate the experimental feature in your browser. Currently, WebBLE is **only available** on Chrome, Chrome Android, and Microsoft Edge. 
+Also, make sure that your computer supports Bluetooth Low Energy.
+Otherwise, connecting to the Nicla Sense ME will not be possible. 
+
+
+### Record dataset
+Now that you have connected to your device and configured the sensors according to your requirements, the next step is to record the first dataset.
+To do so, click the "Record" button next to your connected device. You will start see data coming in which will be automatically pushed to the edge-ml cloud. Once you click "Stop", edge-ml will redirect you to the dataset you have just recorded. If you want to record another dataset, just go back to your device and click "Record" again.
+
+In this example, we collect three datasets. The first dataset containes multiple repetitions of a 'Shake' gesture. The second dataset contains multiple repetitions of a 'Bump' gesture. For the last dataset we just hold the Arduino still in our hand.
+
 ### Add labels
 ### Train edge-ml model
 _Coming soon._
