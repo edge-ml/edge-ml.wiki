@@ -39,7 +39,8 @@ This wiki page gives you a quick intro into edge-ml.
     - [2-Factor-Authentication]()
 
 ## Before you start
-
+### How is edge-ml organized?
+### Registration
 
 ## Creating your first edge-ml model
 ### Create project
@@ -47,7 +48,9 @@ This wiki page gives you a quick intro into edge-ml.
 ### Upload dataset
 ### Add labels
 ### Train edge-ml model
+_Coming soon._
 ### Deploy and use
+_Coming soon._
 
 
 ## How to contribute
