@@ -24,7 +24,7 @@ This wiki page gives you a quick intro into edge-ml.
   - [Train edge-ml model](Build-your-first-model)
   - [Deploy and use](Build-your-first-model)
 - **[How to contribute]()**
-  - Submit an issue
+  - [Submit an issue]()
   - [Join the development]()
 - **[Advanced]()**
   - [Projects]()
