@@ -15,19 +15,21 @@ If you are using _edge-ml_ and would like to cite it in your research please use
 
 ## Overview
 This wiki page gives you a quick intro into edge-ml.
-- **[Before you start](Before-you-start)**
-- **[Creating your first edge-ml model](Creating-your-first-edge-ml-model)**
-  - [Create project](Create-project)
-  - [Connect device](Connect-device)
-  - [Upload datasets](Upload-datasets)
-  - [Add Labels](Add-Labels)
-  - [Train edge-ml model](Train-edge-ml-model)
-  - [Deploy and use](Deploy-and-use)
-- **[How to contribute](How-to-)**
-  - [Submit an issue]()
-  - [Join the development]()
-- **[Advanced]()**
-  - [Projects]()
+- **[Before you start](#Before-you-start)**
+    - [How is edge-ml organized?](#How-is-edge-ml-organized)
+    - [Registration](#Registration)
+- **[Creating your first edge-ml model](#Creating-your-first-edge-ml-model)**
+  - [Create project](#Create-project)
+  - [Connect device](#Connect-device)
+  - [Upload datasets](#Upload-datasets)
+  - [Add Labels](#Add-Labels)
+  - [Train edge-ml model](#Train-edge-ml-model)
+  - [Deploy and use](#Deploy-and-use)
+- **[How to contribute](#How-to-contribute)**
+  - [Submit an issue](#Submit-an-issue)
+  - [Join the development](#Join-the-development)
+- **[Advanced](#Advanced)**
+  - [Projects](#Projects)
     - [Settings]()
     - [Adding team members]()
     - [Enable Device API]()
