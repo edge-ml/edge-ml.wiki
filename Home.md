@@ -74,6 +74,8 @@ To do so, click the "Record" button next to your connected device. You will star
 In this example, we collect two datasets. The first dataset containes multiple repetitions of a 'Shake' gesture. The second dataset contains multiple repetitions of a 'Bump' gesture. We leave small breaks between the gesture repetitions to classify 'No Gesture' later.
 
 ### Add labels
+Now that you have collected your training data, you have to add labels to it so that they can be processed later.
+
 ### Train edge-ml model
 _Coming soon._
 ### Deploy and use
