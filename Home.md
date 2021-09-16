@@ -76,13 +76,15 @@ In this example, we collect two datasets. The first dataset containes multiple r
 Now that you have collected your training data, you have to add labels to it so that they can be processed in the model training generation step later. Please navigate to "Labelings" in the top navigation bar in your project. Then click "+ Add Labeling Set" to add a new set of labels. You can now enter the name of the labeling set (e.g., in our case "Gesture Labels"). Then click on "+ Add Label" to add your desired labels. In our example scenario we are adding the labels based on the data we recorded earlier by adding 'Shake', 'Bump', and 'No Gesture'. The colors for the labels are generate automatically for you and you can easily change them by entering a different color HEX code.
 
 ### Train edge-ml model
-_Coming soon._
+_Release pending._
 
 ### Deploy and use
 _Coming soon._
 
 
 ## How to contribute
+edge-ml is open-source and we love to see others contribute. Our dedicated team of researchers and developers constantly works on making edge-ml the best end-to-end embedded machine learning framework for everyone.
+
 ### Submit an issue
 ### Join the development
 
