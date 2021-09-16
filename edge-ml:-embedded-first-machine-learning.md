@@ -1,5 +1,5 @@
-# Welcome to the _edge-ml_ wiki!
-Here you can find all the information you need to get started with your first project using _edge-ml_ today.
+
+Welcome to the _edge-ml_ wiki. Here you can find all the information you need to get started with your first project using _edge-ml_ today.
 
 _edge-ml_ helps developers build models faster and more robustly with an open-source toolchain for embedded machine learning. With a few simple steps _edge-ml_ lets you record data, label samples, train models and deploy validated embedded machine learning directly on the edge. _edge-ml_ requires minimal initilization and supports upload in real-time as well as in bulk from the edge. Models are generated using AutoML therefore requiring minimal user configuration. The models are optimized for resource-constrained embedded chips based on hardware-aware neural network training.
 
@@ -26,7 +26,7 @@ This wiki page gives you a quick intro into edge-ml.
   - [Train edge-ml model](#Train-edge-ml-model)
   - [Deploy and use](#Deploy-and-use)
 - **[How to contribute](#How-to-contribute)**
-  - [Submit an issue](#Submit-an-issue)
+  - [Submit an issue](#Submit-an-issue-or-feature)
   - [Join the development](#Join-the-development)
 - **[Advanced](#Advanced)**
   - [Projects](#Projects)
@@ -85,7 +85,9 @@ _Coming soon._
 ## How to contribute
 edge-ml is open-source and we love to see others contribute. Our dedicated team of researchers and developers constantly works on making edge-ml the best end-to-end embedded machine learning framework for everyone.
 
-### Submit an issue
+### Submit an issue or feature
+Did you experience a bug? 🐛 Do you have a feature request? Please [join the discussion](https://github.com/edge-ml/edge-ml/discussions) and make yourself heard.
+
 ### Join the development
 
 
