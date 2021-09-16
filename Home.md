@@ -20,10 +20,10 @@ This wiki page gives you a quick intro into edge-ml.
   - [Create project](Create-project)
   - [Connect device](Connect-device)
   - [Upload datasets](Upload-datasets)
-  - [Add Labels](Adding-Labels)
-  - [Train edge-ml model](Build-your-first-model)
-  - [Deploy and use](Build-your-first-model)
-- **[How to contribute]()**
+  - [Add Labels](Add-Labels)
+  - [Train edge-ml model](Train-edge-ml-model)
+  - [Deploy and use](Deploy-and-use)
+- **[How to contribute](How-to-)**
   - [Submit an issue]()
   - [Join the development]()
 - **[Advanced]()**
@@ -40,8 +40,31 @@ This wiki page gives you a quick intro into edge-ml.
 
 ## Before you start
 
+
 ## Creating your first edge-ml model
 ### Create project
 ### Connect device
 ### Upload dataset
 ### Add labels
+### Train edge-ml model
+### Deploy and use
+
+
+## How to contribute
+### Submit an issue
+### Join the development
+
+
+## Advanced
+### Projects
+#### Settings
+#### Adding team members
+#### Enable Device API
+
+### Datasets
+#### CSV Upload / Download
+#### Arduino, Android, node.js Libraries
+
+### Account
+#### Settings
+#### 2-Factor-Authentication
