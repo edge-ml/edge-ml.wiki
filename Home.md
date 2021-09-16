@@ -17,7 +17,7 @@ If you are using _edge-ml_ and would like to cite it in your research please use
 This wiki page gives you a quick intro into edge-ml.
 - **[Before you start](#Before-you-start)**
     - [How is edge-ml organized?](#How-is-edge-ml-organized)
-    - [Registration](#Registration)
+    - [Register](#Register)
 - **[Creating your first edge-ml model](#Creating-your-first-edge-ml-model)**
   - [Create project](#Create-project)
   - [Connect device](#Connect-device)
