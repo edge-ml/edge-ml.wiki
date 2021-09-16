@@ -71,7 +71,7 @@ Otherwise, connecting to the Nicla Sense ME will not be possible.
 Now that you have connected to your device and configured the sensors according to your requirements, the next step is to record the first dataset.
 To do so, click the "Record" button next to your connected device. You will start see data coming in which will be automatically pushed to the edge-ml cloud. Once you click "Stop", edge-ml will redirect you to the dataset you have just recorded. If you want to record another dataset, just go back to your device and click "Record" again.
 
-In this example, we collect three datasets. The first dataset containes multiple repetitions of a 'Shake' gesture. The second dataset contains multiple repetitions of a 'Bump' gesture. For the last dataset we just hold the Arduino still in our hand.
+In this example, we collect two datasets. The first dataset containes multiple repetitions of a 'Shake' gesture. The second dataset contains multiple repetitions of a 'Bump' gesture. We leave small breaks between the gesture repetitions to classify 'No Gesture' later.
 
 ### Add labels
 ### Train edge-ml model
