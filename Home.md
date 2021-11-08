@@ -39,6 +39,9 @@ This wiki page gives you a quick intro into edge-ml.
     - [Adding team members]()
     - [Enable Device API]()
   - [Datasets]()
+    - [Labelings and Labels](#Labelings-and-Labels)
+    - [CSV Header Format](#CSV-Header-Format)
+    - [Example Dataset](#Example-Dataset)
     - [CSV Upload / Download]()
     - [Arduino, Android, node.js Libraries]()
   - Account
@@ -89,7 +92,7 @@ If you use Visual Studio Code, debugging React code is easy, click [here](https:
 
 
 ### Troubleshooting
-* Windows does not support the nodejs debug options. You must run edge-ml on Windows Subsystem for Linux or WSL 2.
+* Windows does not support the nodejs debug options. You must run edge-ml on Windows Subsystem for Linux or WSL 2. If you get an error message similar to this one: `Error: Cannot find module 'C:\Workspace\edge-ml\authentication\$NODE_DEBUG_OPTION'` this is the reason.
 * if you use Windows Subsystem for Linux or WSL 2 and cannot access localhost:3001, try http://127.0.0.1:3001 instead of localhost, or restart the Subsystem and try again.
 
 
@@ -147,9 +150,45 @@ Did you experience a bug? 🐛 Do you have a feature request? Please [join the d
 #### Enable Device API
 
 ### Datasets
+
+#### Labelings and Labels
+Datasets can be labelled to mark features e.g. for machine learning. We use following terminology:
+* "labelings" are basically groups of "labels" ...
+
+
+Importing and exporting datasets is possibles via CSV (comma separated values) files. 
+The first record/line in the CSV file is the header containing a list of field names. 
+Before reading on, make yourself familiar what labelings/labels are in edge-ml and how they are used.
+
+#### CSV Header Format
+We use the following (header )format, with which you have to comply with, if you want to import custom datasets:
+* 'time', used for UNIX timestamps
+* all sensors used, in the following format: "sensor\__sensorName_[_sensorUnit_], for each value that a specific sensor captured at a specific point in time; e.g. sensor_accX[m/s²] for acceleration in the x-direction.
+* all labelings and labels used in the following format: label_labelingName_labelName; e.g. label_labeling1_label11, label_labeling1_label12,..., label_labeling2_label21, label_labeling2_label22
+
+
+Some things to keep in mind:
+* Labels of a labeling with the same name must not overlap. Edge-ml ensures this when creating/editing label(ing)s, but custom datasets must conform to this. Overlapping is forbidden, because it cannot be recreated when uploading and downloading the same dataset again.
+* Different labels of a labeling are allowed to overlap though.
+* To label a time stamp, simply add any string between the commas, expect the empty string. We simply use 'x' when downloading a dataset.
+
+#### Example Dataset
+Consider following scenario: We took sensor data of acceleration sensors in three dimensions on the 5th August 2021 on four points in time. The unit for acceleration is m/s². We have labeling1 with labels label1, label2 and labeling2 with labels label3, label4. 
+The CSV file looks like this:
+
+```
+time,sensor_accX[m/s²],sensor_accY[m/s²],sensor_accZ[m/s²],label_labeling1_label1,label_labeling1_label2,label_labeling2_label3,label_labeling2_label4
+1628168415000,2,2,2,x,,x,
+1628168416000,4,2,4,x,,,
+1628168417000,8,3,8,,x,,x
+1628168418000,16,4,16,,x,,
+```
+
 #### CSV Upload / Download
 ##### Upload
+Datasets can be uploaded as CSV files if they comply with our [CSV format](#CSV-Header-Format). Simply click on "+ Add Project" in the navbar on the left side, and the choose "Upload CSV Files"
 ##### Download
+Datasets can be downloaded as CSV file. Select your project and dataset in the navbar on the left side, and click "View" to open a dataset. Then simply click "Download as CSV" in the "Management" section on the right. Everything you need to know about the CSV file is explained [here](#CSV-Header-Format).
 
 #### Arduino, Android, node.js Libraries
 Please follow the readmes of the repositories to learn how to use our Arduino, Android and node.js libraries:
