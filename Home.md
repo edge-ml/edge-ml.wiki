@@ -153,12 +153,16 @@ Did you experience a bug? 🐛 Do you have a feature request? Please [join the d
 
 #### Labelings and Labels
 Datasets can be labelled to mark features e.g. for machine learning. We use following terminology:
-* "labelings" are basically groups of "labels" ...
+* "labelings" are basically groups of "labels"; a dataset cannot be labelled with labelings directly, but with individual labels of a labeling
+* multiple labelings (label groups), each containing multiple labels, can be created or imported
+* labels of a labeling (aka the label group) must each have a unique name
+* one specific label must not overlap in a dataset; this is prevented by edge-ml, but custom datasets need to comply
+* different labels, even from the same labeling (label group), are allowed to overlap though
 
 
 Importing and exporting datasets is possibles via CSV (comma separated values) files. 
 The first record/line in the CSV file is the header containing a list of field names. 
-Before reading on, make yourself familiar what labelings/labels are in edge-ml and how they are used.
+Before reading on, [make yourself familiar what labelings/labels are in edge-ml](#Labelings-and-Labels) and how they are used.
 
 #### CSV Header Format
 We use the following (header )format, with which you have to comply with, if you want to import custom datasets:
