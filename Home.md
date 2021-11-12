@@ -18,11 +18,7 @@ If you are using _edge-ml_ and would like to cite it in your research please use
 This wiki page gives you a quick intro into edge-ml.
 - **[Before you start](#Before-you-start)**
     - [How is edge-ml organized?](#How-is-edge-ml-organized)
-    - [Register](#Register)
-- **[Installation Guide](#Installation-Guide)**
-    - [Prerequisites](#Prerequisites)
-    - [Starting edge-ml](#Starting-edge-ml)
-    - [Troubleshooting](#Troubleshooting)
+    - [Register](#Register)    
 - **[Creating your first edge-ml model](#Creating-your-first-edge-ml-model)**
   - [Create project](#Create-project)
   - [Connect device](#Connect-device)
@@ -33,6 +29,9 @@ This wiki page gives you a quick intro into edge-ml.
 - **[How to contribute](#How-to-contribute)**
   - [Submit an issue](#Submit-an-issue-or-feature)
   - [Join the development](#Join-the-development)
+    - [Prerequisites](#Prerequisites)
+    - [Starting edge-ml](#Starting-edge-ml)
+    - [Troubleshooting](#Troubleshooting)
 - **[Advanced](#Advanced)**
   - [Projects](#Projects)
     - [Settings]()
@@ -51,50 +50,6 @@ This wiki page gives you a quick intro into edge-ml.
 ## Before you start
 ### How is edge-ml organized?
 ### Registration
-
-## Installation Guide
-### Prerequisites
-* docker, nodejs (> v10) and npm must be installed. It is recommended to have nodemon installed as well.
-* Windows does not support the nodejs debug options. You must run edge-ml on Windows Subsystem for Linux or WSL 2.
-* We discourage the use of Windows. It is supported, but it can be tricky to get everything to work, especially if you use the Windows Subsystem for Linux or WSL 2 alongside with Docker Desktop for Windows.
-
-### Installation
-* do `git clone --recurse-submodules https://github.com/edge-ml/edge-ml.git`
-* make sure docker (desktop) is running
-* cd into the edge-ml folder and compose & start the mongo database with `docker-compose up -d mongo`
-* cd into ./authentication and do npm install
-* cd into ./backend and do npm install
-* cd into ./frontend and do npm install
-
-### Starting edge-ml
-(if you don't want automatic server refreshs when you modify the code, you can substitute "nodemon" with "node")
-
-* make sure docker (desktop) is running, do `docker-compose up -d mongo` to start the database
-* cd into ./authentication and do nodemon server.js 
-* cd into ./backend and do nodemon server.js 
-* cd into ./frontend and do npm start (or yarn start)
-
-The order is important, the authentication part and the backend need to run before the frontend is started.
-You should now get a message similar to this one: 
-
-`Something is already running on port 3000. Probably:`
-  `/path/to/nodejs server.js (pid 8753)`
-  `in /path/to/edge-ml/backend`
-
-`Would you like to run the app on another port instead? (Y/n)`
-
-* type Y and hit enter. A browser window should open. If not, open one yourself with URL localhost:3001
-
-Every time you run edge-ml, you need to go through these steps again. You can put these commands in a bash script for convenience.
- 
-Now you should be good to go. Any change in the source code will automatically refresh the server and frontend when nodemon is used.
-If you use Visual Studio Code, debugging React code is easy, click [here](https://code.visualstudio.com/docs/nodejs/reactjs-tutorial#_debugging-react) for a guide.
-
-
-### Troubleshooting
-* Windows does not support the nodejs debug options. You must run edge-ml on Windows Subsystem for Linux or WSL 2. If you get an error message similar to this one: `Error: Cannot find module 'C:\Workspace\edge-ml\authentication\$NODE_DEBUG_OPTION'` this is the reason.
-* if you use Windows Subsystem for Linux or WSL 2 and cannot access localhost:3001, try http://127.0.0.1:3001 instead of localhost, or restart the Subsystem and try again.
-
 
 ## Creating your first edge-ml model
 ### Create project
@@ -141,6 +96,47 @@ edge-ml is open-source and we love to see others contribute. Our dedicated team 
 Did you experience a bug? 🐛 Do you have a feature request? Please [join the discussion](https://github.com/edge-ml/edge-ml/discussions) and make yourself heard.
 
 ### Join the development
+#### Prerequisites
+* docker, nodejs (> v10) and npm must be installed. It is recommended to have nodemon installed as well.
+* Windows does not support the nodejs debug options. You must run edge-ml on Windows Subsystem for Linux or WSL 2. WSL 2 however does not support React hot reload though, so you might be better off using a VM. 
+* We discourage the use of Windows. It is supported, but it can be tricky to get everything to work, especially if you use the Windows Subsystem for Linux or WSL 2 alongside with Docker Desktop for Windows.
+
+#### Installation
+* do `git clone --recurse-submodules https://github.com/edge-ml/edge-ml.git`
+* make sure docker (desktop) is running
+* cd into the edge-ml folder and compose & start the mongo database with `docker-compose up -d mongo`
+* cd into ./authentication and do npm install
+* cd into ./backend and do npm install
+* cd into ./frontend and do npm install
+
+#### Starting edge-ml
+(if you don't want automatic server refreshs when you modify the code, you can substitute "nodemon" with "node")
+
+* make sure docker (desktop) is running, do `docker-compose up -d mongo` to start the database
+* cd into ./authentication and do nodemon server.js 
+* cd into ./backend and do nodemon server.js 
+* cd into ./frontend and do npm start (or yarn start)
+
+The order is important, the authentication part and the backend need to run before the frontend is started.
+You should now get a message similar to this one: 
+
+`Something is already running on port 3000. Probably:`
+  `/path/to/nodejs server.js (pid 8753)`
+  `in /path/to/edge-ml/backend`
+
+`Would you like to run the app on another port instead? (Y/n)`
+
+* type Y and hit enter. A browser window should open. If not, open one yourself with URL localhost:3001
+
+Every time you run edge-ml, you need to go through these steps again. You can put these commands in a bash script for convenience.
+ 
+Now you should be good to go. Any change in the source code will automatically refresh the server and frontend when nodemon is used.
+If you use Visual Studio Code, debugging React code is easy, click [here](https://code.visualstudio.com/docs/nodejs/reactjs-tutorial#_debugging-react) for a guide.
+
+
+#### Troubleshooting
+* Windows does not support the nodejs debug options. You must run edge-ml on Windows Subsystem for Linux or WSL 2. If you get an error message similar to this one: `Error: Cannot find module 'C:\Workspace\edge-ml\authentication\$NODE_DEBUG_OPTION'` this is the reason.
+* if you use Windows Subsystem for Linux or WSL 2 and cannot access localhost:3001, try http://127.0.0.1:3001 instead of localhost, or restart the Subsystem and try again.
 
 
 ## Advanced
