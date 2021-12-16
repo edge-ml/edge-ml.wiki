@@ -98,8 +98,6 @@ Did you experience a bug? 🐛 Do you have a feature request? Please [join the d
 ### Join the development
 #### Prerequisites
 * docker, nodejs (> v10) and npm must be installed. It is recommended to have nodemon installed as well.
-* Windows does not support the nodejs debug options. You must run edge-ml on Windows Subsystem for Linux or WSL 2. WSL 2 however does not support React hot reload though, so you might be better off using a VM. 
-* We discourage the use of Windows. It is supported, but it can be tricky to get everything to work, especially if you use the Windows Subsystem for Linux or WSL 2 alongside with Docker Desktop for Windows.
 
 #### Installation
 * do `git clone --recurse-submodules https://github.com/edge-ml/edge-ml.git`
@@ -135,9 +133,7 @@ If you use Visual Studio Code, debugging React code is easy, click [here](https:
 
 
 #### Troubleshooting
-* Windows does not support the nodejs debug options. You must run edge-ml on Windows Subsystem for Linux or WSL 2. If you get an error message similar to this one: `Error: Cannot find module 'C:\Workspace\edge-ml\authentication\$NODE_DEBUG_OPTION'` this is the reason.
-* if you use Windows Subsystem for Linux or WSL 2 and cannot access localhost:3001, try http://127.0.0.1:3001 instead of localhost, or restart the Subsystem and try again.
-
+* if you use Windows Subsystem for Linux or WSL 2 and cannot access localhost:3001, try http://127.0.0.1:3001 instead of localhost, or restart the Subsystem and try again. If that still does not work, you might be better off using edge-ml in Windows natively, instead of WSL.
 
 ## Advanced
 ### Projects
