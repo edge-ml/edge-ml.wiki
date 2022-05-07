@@ -133,7 +133,32 @@ If you use Visual Studio Code, debugging React code is easy, click [here](https:
 
 
 #### Troubleshooting
-* if you use Windows Subsystem for Linux or WSL 2 and cannot access localhost:3001, try http://127.0.0.1:3001 instead of localhost, or restart the Subsystem and try again. If that still does not work, you might be better off using edge-ml in Windows natively, instead of WSL.
+1. if you use Windows Subsystem for Linux or WSL 2 and cannot access localhost:3001, try http://127.0.0.1:3001 instead of localhost, or restart the Subsystem and try again. If that still does not work, you might be better off using edge-ml in Windows natively, instead of WSL.
+
+2. if you use macOS and have trouble installing the requirements for the machine learning component (namely matrixplofile), resulting in this [error](https://github.com/matrix-profile-foundation/matrixprofile/issues/2), try the following: 
+
+* download the matrixprofile source from [github](https://github.com/matrix-profile-foundation/matrixprofile)
+* head into the matrixprofile folder and do `python setup.py install`, this will result in a crash as well, we're interested in the exact clang command that's the cause of the crash, e.g.: 
+
+```
+clang -bundle -undefined dynamic_lookup -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.sdk -L/usr/local/opt/llvm/lib -I/usr/local/opt/llvm/include build/temp.macosx-12-arm64-3.9/matrixprofile/algorithms/cympx.o -o build/lib.macosx-12-arm64-3.9/matrixprofile/algorithms/cympx.cpython-39-darwin.so -fopenmp
+ld: warning: directory not found for option '-L/usr/local/opt/llvm/lib'
+ld: library not found for -lomp
+clang-13: error: linker command failed with exit code 1 (use -v to see invocation)
+error: command '/opt/homebrew/opt/llvm/bin/clang' failed with exit code 1
+```
+
+* (you need to have homebrew installed for this) do `brew install clang-omp`
+* locate the lib folder for the llvm installation from homebrew, probably `/opt/homebrew/Cellar/llvm/<<VERSION_NUMBER>>/lib/`
+* back in the matrixprofile folder execute the same command that created an error, but with following option: `-L<<PATH TO llvm LIB>>`, like so:
+
+```
+clang -L/opt/homebrew/Cellar/llvm/13.0.1_1/lib/ -bundle -undefined dynamic_lookup -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX12.sdk -L/usr/local/opt/llvm/lib -I/usr/local/opt/llvm/include build/temp.macosx-12-arm64-3.9/matrixprofile/algorithms/cympx.o -o build/lib.macosx-12-arm64-3.9/matrixprofile/algorithms/cympx.cpython-39-darwin.so -fopenmp
+ld: warning: directory not found for option '-L/usr/local/opt/llvm/lib'
+```
+* now do `pip install -e .`, which hopefully should raise no error anymore
+
+
 
 ## Advanced
 ### Projects
